@@ -1,0 +1,840 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="cl.llanquihuetour.ui.VentanaRegistros">
+  <grid id="27dc6" binding="panelPrincipal" layout-manager="BorderLayout" hgap="-1" vgap="-1">
+    <constraints>
+      <xy x="20" y="20" width="1000" height="868"/>
+    </constraints>
+    <properties>
+      <background color="-1"/>
+    </properties>
+    <border type="none"/>
+    <children>
+      <grid id="37040" binding="panelTop" layout-manager="GridLayoutManager" row-count="1" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+        <margin top="0" left="0" bottom="0" right="0"/>
+        <constraints border-constraint="First"/>
+        <properties>
+          <background color="-3479822"/>
+          <foreground color="-14145496"/>
+          <preferredSize width="700" height="50"/>
+        </properties>
+        <border type="empty" title-justification="2">
+          <size top="10" left="10" bottom="10" right="10"/>
+        </border>
+        <children>
+          <component id="47eb4" class="javax.swing.JLabel" binding="txtTitulo">
+            <constraints>
+              <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <font size="22" style="1"/>
+              <foreground color="-14145496"/>
+              <text value="Registros | Llanquihue Tour"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+      <grid id="224e6" binding="panelTipoRegistro" layout-manager="GridLayoutManager" row-count="2" column-count="2" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+        <margin top="0" left="0" bottom="0" right="0"/>
+        <constraints border-constraint="Center"/>
+        <properties>
+          <background color="-1"/>
+        </properties>
+        <border type="empty">
+          <size top="10" left="10" bottom="10" right="10"/>
+        </border>
+        <children>
+          <component id="2aa59" class="javax.swing.JComboBox" binding="cbxTipoRegistro">
+            <constraints>
+              <grid row="0" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="300" height="-1"/>
+              </grid>
+            </constraints>
+            <properties/>
+          </component>
+          <component id="c7e58" class="javax.swing.JLabel" binding="txtTipoRegistro">
+            <constraints>
+              <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="4" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <font style="1"/>
+              <foreground color="-14145496"/>
+              <labelFor value="2aa59"/>
+              <text value="Tipo de Registro"/>
+            </properties>
+          </component>
+          <grid id="dd2cc" binding="panelInfoRegistros" layout-manager="FormLayout">
+            <rowspec value="center:max(d;4px):noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:max(d;4px):noGrow"/>
+            <rowspec value="top:4dlu:noGrow"/>
+            <rowspec value="center:max(d;4px):noGrow"/>
+            <colspec value="fill:d:grow"/>
+            <constraints>
+              <grid row="1" column="0" row-span="1" col-span="2" vsize-policy="3" hsize-policy="3" anchor="1" fill="1" indent="0" use-parent-layout="false">
+                <minimum-size width="-1" height="250"/>
+              </grid>
+            </constraints>
+            <properties>
+              <background color="-3479822"/>
+            </properties>
+            <border type="empty">
+              <size top="10" left="10" bottom="10" right="10"/>
+            </border>
+            <children>
+              <grid id="23b1f" binding="panelGuiaTuristico" layout-manager="GridLayoutManager" row-count="5" column-count="6" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+                <margin top="0" left="0" bottom="0" right="0"/>
+                <constraints>
+                  <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="1" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms defaultalign-horz="false" defaultalign-vert="false"/>
+                </constraints>
+                <properties>
+                  <background color="-3479822"/>
+                  <minimumSize width="700" height="180"/>
+                </properties>
+                <border type="empty">
+                  <size top="12" left="0" bottom="0" right="0"/>
+                </border>
+                <children>
+                  <component id="90038" class="javax.swing.JLabel" binding="txtNombreGuiaTuristico">
+                    <constraints>
+                      <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <font style="1"/>
+                      <foreground color="-14145496"/>
+                      <text value="Nombre:"/>
+                    </properties>
+                  </component>
+                  <component id="2dbbb" class="javax.swing.JTextField" binding="inputNombreGuiaTuristico">
+                    <constraints>
+                      <grid row="0" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="150" height="-1"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-3479822"/>
+                    </properties>
+                  </component>
+                  <component id="b04f4" class="javax.swing.JLabel" binding="txtApellidoGuiaTuristico">
+                    <constraints>
+                      <grid row="0" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <font style="1"/>
+                      <foreground color="-14145496"/>
+                      <text value="Apellido"/>
+                    </properties>
+                  </component>
+                  <component id="f0075" class="javax.swing.JTextField" binding="inputApellidoGuiaTuristico">
+                    <constraints>
+                      <grid row="0" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="150" height="-1"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-3479822"/>
+                    </properties>
+                  </component>
+                  <component id="1941b" class="javax.swing.JLabel" binding="txtRutGuiaTuristico">
+                    <constraints>
+                      <grid row="0" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <font style="1"/>
+                      <foreground color="-14145496"/>
+                      <text value="RUT:"/>
+                    </properties>
+                  </component>
+                  <component id="4961c" class="javax.swing.JTextField" binding="inputRutGuiaTuristico">
+                    <constraints>
+                      <grid row="0" column="5" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <background color="-3479822"/>
+                    </properties>
+                  </component>
+                  <component id="768af" class="javax.swing.JLabel" binding="txtCorreoGuiaTuristico">
+                    <constraints>
+                      <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <font style="1"/>
+                      <foreground color="-14145496"/>
+                      <text value="Correo:"/>
+                    </properties>
+                  </component>
+                  <component id="a9063" class="javax.swing.JTextField" binding="inputCorreoGuiaTuristico">
+                    <constraints>
+                      <grid row="1" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="150" height="-1"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-3479822"/>
+                    </properties>
+                  </component>
+                  <component id="ede95" class="javax.swing.JLabel" binding="txtTelefonoGuiaTuristico">
+                    <constraints>
+                      <grid row="1" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <font style="1"/>
+                      <foreground color="-14145496"/>
+                      <text value="Teléfono:"/>
+                    </properties>
+                  </component>
+                  <component id="6e54a" class="javax.swing.JTextField" binding="inputTelefonoGuiaTuristico">
+                    <constraints>
+                      <grid row="1" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="150" height="-1"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-3479822"/>
+                    </properties>
+                  </component>
+                  <component id="da0ea" class="javax.swing.JLabel" binding="txtIdGuiaTuristico">
+                    <constraints>
+                      <grid row="1" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <font style="1"/>
+                      <foreground color="-14145496"/>
+                      <text value="ID Guía:"/>
+                    </properties>
+                  </component>
+                  <component id="c35d5" class="javax.swing.JTextField" binding="inputIdGuiaTuristico">
+                    <constraints>
+                      <grid row="1" column="5" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="150" height="-1"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-3479822"/>
+                    </properties>
+                  </component>
+                  <component id="1d17" class="javax.swing.JLabel" binding="txtCargoGuiaTuristico">
+                    <constraints>
+                      <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <font style="1"/>
+                      <foreground color="-14145496"/>
+                      <text value="Cargo:"/>
+                    </properties>
+                  </component>
+                  <component id="948ab" class="javax.swing.JTextField" binding="inputCargoGuiaTuristico">
+                    <constraints>
+                      <grid row="2" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="150" height="-1"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-3479822"/>
+                    </properties>
+                  </component>
+                  <component id="54ab" class="javax.swing.JLabel" binding="txtCertificadoGuiaTuristico">
+                    <constraints>
+                      <grid row="2" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <font style="1"/>
+                      <foreground color="-14145496"/>
+                      <text value="¿Certificado?"/>
+                    </properties>
+                  </component>
+                  <component id="7fc02" class="javax.swing.JCheckBox" binding="inputCheckCertificadoGuiaTuristico">
+                    <constraints>
+                      <grid row="2" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <background color="-3479822"/>
+                      <hideActionText value="false"/>
+                      <text value=""/>
+                    </properties>
+                  </component>
+                  <grid id="9f7b5" binding="panelDireccionGuiaTur" layout-manager="GridLayoutManager" row-count="1" column-count="8" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+                    <margin top="0" left="0" bottom="0" right="0"/>
+                    <constraints>
+                      <grid row="4" column="0" row-span="1" col-span="6" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <background color="-3479822"/>
+                    </properties>
+                    <border type="none"/>
+                    <children>
+                      <component id="b0b64" class="javax.swing.JLabel" binding="txtCalleDireccionGuiaTuristico">
+                        <constraints>
+                          <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                        </constraints>
+                        <properties>
+                          <font style="1"/>
+                          <foreground color="-14145496"/>
+                          <text value="Calle:"/>
+                        </properties>
+                      </component>
+                      <component id="c2e16" class="javax.swing.JTextField" binding="inputCalleDireccionGuiaTuristico">
+                        <constraints>
+                          <grid row="0" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                            <preferred-size width="150" height="-1"/>
+                          </grid>
+                        </constraints>
+                        <properties>
+                          <background color="-3479822"/>
+                        </properties>
+                      </component>
+                      <component id="cfdc1" class="javax.swing.JLabel" binding="txtNumeroDireccionGuiaTuristico">
+                        <constraints>
+                          <grid row="0" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                        </constraints>
+                        <properties>
+                          <font style="1"/>
+                          <foreground color="-14145496"/>
+                          <text value="Número:"/>
+                        </properties>
+                      </component>
+                      <component id="db43a" class="javax.swing.JTextField" binding="inputNumeroDireccionGuiaTuristico">
+                        <constraints>
+                          <grid row="0" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                            <preferred-size width="150" height="-1"/>
+                          </grid>
+                        </constraints>
+                        <properties>
+                          <background color="-3479822"/>
+                        </properties>
+                      </component>
+                      <component id="7df31" class="javax.swing.JLabel" binding="txtCiudadDireccionGuiaTuristico">
+                        <constraints>
+                          <grid row="0" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                        </constraints>
+                        <properties>
+                          <font style="1"/>
+                          <foreground color="-14145496"/>
+                          <text value="Ciudad: "/>
+                        </properties>
+                      </component>
+                      <component id="de6cb" class="javax.swing.JTextField" binding="inputCiudadDireccionGuiaTuristico">
+                        <constraints>
+                          <grid row="0" column="5" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                            <preferred-size width="150" height="-1"/>
+                          </grid>
+                        </constraints>
+                        <properties>
+                          <background color="-3479822"/>
+                        </properties>
+                      </component>
+                      <component id="eff39" class="javax.swing.JLabel" binding="txtRegionDireccionGuiaTuristico">
+                        <constraints>
+                          <grid row="0" column="6" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                        </constraints>
+                        <properties>
+                          <font style="1"/>
+                          <foreground color="-14145496"/>
+                          <text value="Región:"/>
+                        </properties>
+                      </component>
+                      <component id="66d06" class="javax.swing.JTextField" binding="inputRegionDireccionGuiaTuristico">
+                        <constraints>
+                          <grid row="0" column="7" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                            <preferred-size width="150" height="-1"/>
+                          </grid>
+                        </constraints>
+                        <properties>
+                          <background color="-3479822"/>
+                        </properties>
+                      </component>
+                    </children>
+                  </grid>
+                  <grid id="f937b" binding="panelTituloDireccionGuiaTur" layout-manager="GridLayoutManager" row-count="1" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+                    <margin top="0" left="0" bottom="0" right="0"/>
+                    <constraints>
+                      <grid row="3" column="0" row-span="1" col-span="2" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <background color="-3479822"/>
+                      <foreground color="-14145496"/>
+                    </properties>
+                    <border type="none"/>
+                    <children>
+                      <component id="12123" class="javax.swing.JLabel" binding="txtDireccionGuiaTuristico">
+                        <constraints>
+                          <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                        </constraints>
+                        <properties>
+                          <font style="1"/>
+                          <foreground color="-14145496"/>
+                          <text value="Dirección Guía:"/>
+                        </properties>
+                      </component>
+                    </children>
+                  </grid>
+                </children>
+              </grid>
+              <grid id="4e352" binding="panelVehiculo" layout-manager="GridLayoutManager" row-count="2" column-count="4" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+                <margin top="0" left="0" bottom="0" right="0"/>
+                <constraints>
+                  <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="1" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms defaultalign-horz="false" defaultalign-vert="false"/>
+                </constraints>
+                <properties>
+                  <background color="-3479822"/>
+                </properties>
+                <border type="empty">
+                  <size top="20" left="0" bottom="0" right="0"/>
+                </border>
+                <children>
+                  <component id="a79c4" class="javax.swing.JLabel" binding="txtMarcaVehiculo">
+                    <constraints>
+                      <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <font style="1"/>
+                      <foreground color="-14145496"/>
+                      <text value="Marca:"/>
+                    </properties>
+                  </component>
+                  <component id="2ada4" class="javax.swing.JTextField" binding="inputMarcaVehiculo">
+                    <constraints>
+                      <grid row="1" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="150" height="-1"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-3479822"/>
+                    </properties>
+                  </component>
+                  <component id="6b79b" class="javax.swing.JLabel" binding="txtTipoVehiculo">
+                    <constraints>
+                      <grid row="1" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <font style="1"/>
+                      <foreground color="-14145496"/>
+                      <text value="Tipo:"/>
+                    </properties>
+                  </component>
+                  <component id="2dc12" class="javax.swing.JTextField" binding="inputTipoVehiculo">
+                    <constraints>
+                      <grid row="1" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="150" height="-1"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-3479822"/>
+                    </properties>
+                  </component>
+                  <component id="83851" class="javax.swing.JLabel" binding="txtPatenteVehiculo">
+                    <constraints>
+                      <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <font style="1"/>
+                      <foreground color="-14145496"/>
+                      <text value="Patente:"/>
+                    </properties>
+                  </component>
+                  <component id="9e6f5" class="javax.swing.JTextField" binding="inputPatenteVehiculo">
+                    <constraints>
+                      <grid row="0" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="150" height="-1"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-3479822"/>
+                    </properties>
+                  </component>
+                  <component id="5e18e" class="javax.swing.JLabel" binding="txtModeloVehiculo">
+                    <constraints>
+                      <grid row="0" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <font style="1"/>
+                      <foreground color="-14145496"/>
+                      <text value="Modelo:"/>
+                    </properties>
+                  </component>
+                  <component id="a352c" class="javax.swing.JTextField" binding="inputModeloVehiculo">
+                    <constraints>
+                      <grid row="0" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="150" height="-1"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-3479822"/>
+                    </properties>
+                  </component>
+                </children>
+              </grid>
+              <grid id="eca09" binding="panelColaboradorExterno" layout-manager="GridLayoutManager" row-count="5" column-count="6" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+                <margin top="0" left="0" bottom="0" right="0"/>
+                <constraints>
+                  <grid row="4" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="1" fill="1" indent="0" use-parent-layout="false"/>
+                  <forms defaultalign-horz="false" defaultalign-vert="false"/>
+                </constraints>
+                <properties>
+                  <background color="-3479822"/>
+                  <minimumSize width="700" height="180"/>
+                </properties>
+                <border type="none"/>
+                <children>
+                  <component id="5deaf" class="javax.swing.JLabel" binding="txtNombreColaboradorExterno">
+                    <constraints>
+                      <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <font style="1"/>
+                      <foreground color="-14145496"/>
+                      <text value="Nombre:"/>
+                    </properties>
+                  </component>
+                  <component id="7007c" class="javax.swing.JTextField" binding="inputNombreColaboradorExterno">
+                    <constraints>
+                      <grid row="0" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="150" height="-1"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-3479822"/>
+                    </properties>
+                  </component>
+                  <component id="c1d5a" class="javax.swing.JLabel" binding="txtApellidoColaboradorExterno">
+                    <constraints>
+                      <grid row="0" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <font style="1"/>
+                      <foreground color="-14145496"/>
+                      <text value="Apellido"/>
+                    </properties>
+                  </component>
+                  <component id="b380b" class="javax.swing.JTextField" binding="inputApellidoColaboradorExterno">
+                    <constraints>
+                      <grid row="0" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="150" height="-1"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-3479822"/>
+                    </properties>
+                  </component>
+                  <component id="55d92" class="javax.swing.JLabel" binding="txtRutColaboradorExterno">
+                    <constraints>
+                      <grid row="0" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <font style="1"/>
+                      <foreground color="-14145496"/>
+                      <text value="RUT:"/>
+                    </properties>
+                  </component>
+                  <component id="21241" class="javax.swing.JTextField" binding="inputRutColaboradorExterno">
+                    <constraints>
+                      <grid row="0" column="5" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="150" height="-1"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-3479822"/>
+                    </properties>
+                  </component>
+                  <component id="aad6d" class="javax.swing.JLabel" binding="txtCorreoColaboradorExterno">
+                    <constraints>
+                      <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <font style="1"/>
+                      <foreground color="-14145496"/>
+                      <text value="Correo:"/>
+                    </properties>
+                  </component>
+                  <component id="39d27" class="javax.swing.JTextField" binding="inputCorreoColaboradorExterno">
+                    <constraints>
+                      <grid row="1" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="150" height="-1"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-3479822"/>
+                    </properties>
+                  </component>
+                  <component id="19b9f" class="javax.swing.JLabel" binding="txtTelefonoColaboradorExterno">
+                    <constraints>
+                      <grid row="1" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <font style="1"/>
+                      <foreground color="-14145496"/>
+                      <text value="Teléfono:"/>
+                    </properties>
+                  </component>
+                  <component id="8d103" class="javax.swing.JTextField" binding="inputTelefonoColaboradorExterno">
+                    <constraints>
+                      <grid row="1" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="150" height="-1"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-3479822"/>
+                    </properties>
+                  </component>
+                  <component id="988f6" class="javax.swing.JLabel" binding="txtEmpresaColaboradorExterno">
+                    <constraints>
+                      <grid row="1" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <font style="1"/>
+                      <foreground color="-14145496"/>
+                      <text value="Empresa:"/>
+                    </properties>
+                  </component>
+                  <component id="bcdd4" class="javax.swing.JTextField" binding="inputEmpresaColaboradorExterno">
+                    <constraints>
+                      <grid row="1" column="5" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="150" height="-1"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-3479822"/>
+                    </properties>
+                  </component>
+                  <component id="e0b6e" class="javax.swing.JLabel" binding="txtServicioColaboradorExterno">
+                    <constraints>
+                      <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <font style="1"/>
+                      <foreground color="-14145496"/>
+                      <text value="Servicio:"/>
+                    </properties>
+                  </component>
+                  <component id="17b49" class="javax.swing.JTextField" binding="inputServicioColaboradorExterno">
+                    <constraints>
+                      <grid row="2" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="150" height="-1"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-3479822"/>
+                    </properties>
+                  </component>
+                  <grid id="616d" binding="panelDireccionColab" layout-manager="GridLayoutManager" row-count="1" column-count="8" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+                    <margin top="0" left="0" bottom="0" right="0"/>
+                    <constraints>
+                      <grid row="4" column="0" row-span="1" col-span="6" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <background color="-3479822"/>
+                    </properties>
+                    <border type="none"/>
+                    <children>
+                      <component id="dd96" class="javax.swing.JLabel" binding="txtCalleDireccionColaboradorExterno">
+                        <constraints>
+                          <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                        </constraints>
+                        <properties>
+                          <font style="1"/>
+                          <foreground color="-14145496"/>
+                          <text value="Calle:"/>
+                        </properties>
+                      </component>
+                      <component id="b1cbf" class="javax.swing.JTextField" binding="inputCalleDireccionColaboradorExterno">
+                        <constraints>
+                          <grid row="0" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                            <preferred-size width="150" height="-1"/>
+                          </grid>
+                        </constraints>
+                        <properties>
+                          <background color="-3479822"/>
+                        </properties>
+                      </component>
+                      <component id="ed0ee" class="javax.swing.JLabel" binding="txtNumeroDireccionColaboradorExterno">
+                        <constraints>
+                          <grid row="0" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                        </constraints>
+                        <properties>
+                          <font style="1"/>
+                          <foreground color="-14145496"/>
+                          <text value="Número:"/>
+                        </properties>
+                      </component>
+                      <component id="4f03" class="javax.swing.JTextField" binding="inputNumeroDireccionColaboradorExterno">
+                        <constraints>
+                          <grid row="0" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                            <preferred-size width="150" height="-1"/>
+                          </grid>
+                        </constraints>
+                        <properties>
+                          <background color="-3479822"/>
+                        </properties>
+                      </component>
+                      <component id="c02c" class="javax.swing.JLabel" binding="txtCiudadDireccionColaboradorExterno">
+                        <constraints>
+                          <grid row="0" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                        </constraints>
+                        <properties>
+                          <font style="1"/>
+                          <foreground color="-14145496"/>
+                          <text value="Ciudad: "/>
+                        </properties>
+                      </component>
+                      <component id="cf98d" class="javax.swing.JTextField" binding="inputCiudadDireccionColaboradorExterno">
+                        <constraints>
+                          <grid row="0" column="5" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                            <preferred-size width="150" height="-1"/>
+                          </grid>
+                        </constraints>
+                        <properties>
+                          <background color="-3479822"/>
+                        </properties>
+                      </component>
+                      <component id="1c5f8" class="javax.swing.JLabel" binding="txtRegionDireccionColaboradorExterno">
+                        <constraints>
+                          <grid row="0" column="6" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                        </constraints>
+                        <properties>
+                          <font style="1"/>
+                          <foreground color="-14145496"/>
+                          <text value="Región:"/>
+                        </properties>
+                      </component>
+                      <component id="bb588" class="javax.swing.JTextField" binding="inputRegionDireccionColaboradorExterno">
+                        <constraints>
+                          <grid row="0" column="7" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                            <preferred-size width="150" height="-1"/>
+                          </grid>
+                        </constraints>
+                        <properties>
+                          <background color="-3479822"/>
+                        </properties>
+                      </component>
+                    </children>
+                  </grid>
+                  <grid id="338e6" binding="panelTituloDireccionColab" layout-manager="GridLayoutManager" row-count="1" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+                    <margin top="0" left="0" bottom="0" right="0"/>
+                    <constraints>
+                      <grid row="3" column="0" row-span="1" col-span="3" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <background color="-3479822"/>
+                      <foreground color="-3479822"/>
+                    </properties>
+                    <border type="none"/>
+                    <children>
+                      <component id="3fab" class="javax.swing.JLabel" binding="txtDireccionColaboradorExterno">
+                        <constraints>
+                          <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                        </constraints>
+                        <properties>
+                          <font style="1"/>
+                          <foreground color="-14145496"/>
+                          <text value="Dirección Colaborador Externo:"/>
+                        </properties>
+                      </component>
+                    </children>
+                  </grid>
+                </children>
+              </grid>
+            </children>
+          </grid>
+        </children>
+      </grid>
+      <grid id="eb423" binding="panelSalida" layout-manager="GridLayoutManager" row-count="3" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+        <margin top="0" left="0" bottom="0" right="0"/>
+        <constraints border-constraint="South"/>
+        <properties>
+          <background color="-1"/>
+        </properties>
+        <border type="empty">
+          <size top="10" left="10" bottom="10" right="10"/>
+        </border>
+        <children>
+          <scrollpane id="c9787">
+            <constraints>
+              <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="7" hsize-policy="7" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties/>
+            <border type="none"/>
+            <children>
+              <component id="574a1" class="javax.swing.JTextArea" binding="txtSalida">
+                <constraints/>
+                <properties>
+                  <background color="-1"/>
+                  <foreground color="-14145496"/>
+                  <rows value="10"/>
+                </properties>
+              </component>
+            </children>
+          </scrollpane>
+          <grid id="6083c" binding="panelTextoTituloSalida" layout-manager="GridLayoutManager" row-count="1" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+            <margin top="0" left="0" bottom="0" right="0"/>
+            <constraints>
+              <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1"/>
+              <foreground color="-14145496"/>
+            </properties>
+            <border type="none"/>
+            <children>
+              <component id="7fcd8" class="javax.swing.JLabel">
+                <constraints>
+                  <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <font style="1"/>
+                  <foreground color="-14145496"/>
+                  <text value="Información:"/>
+                </properties>
+              </component>
+            </children>
+          </grid>
+          <grid id="2695b" binding="panelBotones" layout-manager="GridLayoutManager" row-count="1" column-count="4" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+            <margin top="0" left="0" bottom="0" right="0"/>
+            <constraints>
+              <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-1"/>
+            </properties>
+            <border type="empty"/>
+            <children>
+              <component id="6eb1d" class="javax.swing.JButton" binding="btnGuardar">
+                <constraints>
+                  <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <text value="Guardar"/>
+                </properties>
+              </component>
+              <component id="a0f8a" class="javax.swing.JButton" binding="btnMostrar">
+                <constraints>
+                  <grid row="0" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <enabled value="true"/>
+                  <text value="Mostrar registros"/>
+                </properties>
+              </component>
+              <component id="ca9a7" class="javax.swing.JButton" binding="btnLimpiar">
+                <constraints>
+                  <grid row="0" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <text value="Limpiar"/>
+                </properties>
+              </component>
+              <component id="a8b34" class="javax.swing.JButton" binding="btnSalir">
+                <constraints>
+                  <grid row="0" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <text value="Salir"/>
+                </properties>
+              </component>
+            </children>
+          </grid>
+        </children>
+      </grid>
+    </children>
+  </grid>
+</form>
